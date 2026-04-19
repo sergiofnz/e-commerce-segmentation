@@ -1,0 +1,52 @@
+[
+  {
+    "Cluster_KMeans":0,
+    "Recency":140.38,
+    "Frequency":5.43,
+    "Monetary":837.32,
+    "Tama\u00f1o":2138,
+    "Perfil Comercial":"\u2b50 Activo de Alto Valor",
+    "label":"\u2b50 Activo de Alto Valor",
+    "strategy":"Retenci\u00f3n activa: campa\u00f1as de cross-selling en Electronics, upselling personalizado."
+  },
+  {
+    "Cluster_KMeans":1,
+    "Recency":48.69,
+    "Frequency":3.35,
+    "Monetary":247.22,
+    "Tama\u00f1o":1014,
+    "Perfil Comercial":"\ud83d\udd04 Activo Emergente",
+    "label":"\ud83d\udd04 Activo Emergente",
+    "strategy":"Desarrollo: incentivos para aumentar frecuencia, recordatorios post-compra."
+  },
+  {
+    "Cluster_KMeans":2,
+    "Recency":246.74,
+    "Frequency":3.06,
+    "Monetary":453.63,
+    "Tama\u00f1o":1857,
+    "Perfil Comercial":"\u26a0\ufe0f  En Riesgo",
+    "label":"\u26a0\ufe0f  En Riesgo",
+    "strategy":"Reactivaci\u00f3n: descuento de recuperaci\u00f3n, encuesta de satisfacci\u00f3n."
+  },
+  {
+    "Cluster_KMeans":3,
+    "Recency":18.04,
+    "Frequency":5.5,
+    "Monetary":810.69,
+    "Tama\u00f1o":992,
+    "Perfil Comercial":"\ud83c\udfc6 VIP Reciente",
+    "label":"\ud83c\udfc6 VIP Reciente",
+    "strategy":"Fidelizaci\u00f3n premium: programa de puntos, acceso exclusivo, descuentos VIP."
+  },
+  {
+    "Cluster_KMeans":4,
+    "Recency":249.17,
+    "Frequency":1.77,
+    "Monetary":69.1,
+    "Tama\u00f1o":924,
+    "Perfil Comercial":"\ud83d\ude34 Inactivo \/ Dormido",
+    "label":"\ud83d\ude34 Inactivo \/ Dormido",
+    "strategy":"Win-back o depuraci\u00f3n: campa\u00f1a agresiva de retorno o limpieza de base."
+  }
+]

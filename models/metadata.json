@@ -1,0 +1,24 @@
+{
+  "snapshot_date": "2025-09-12",
+  "km_n_clusters": 5,
+  "db_eps": 0.5,
+  "db_min_samples": 5,
+  "km_silhouette": 0.273,
+  "km_dbi": 1.1038,
+  "db_silhouette": 0.1526,
+  "db_dbi": 2.036,
+  "rfm_stats": {
+    "Recency": {
+      "min": 1,
+      "max": 729
+    },
+    "Frequency": {
+      "min": 1,
+      "max": 12
+    },
+    "Monetary": {
+      "min": 1.24,
+      "max": 13885.1
+    }
+  }
+}

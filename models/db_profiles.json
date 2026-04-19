@@ -1,0 +1,38 @@
+[
+  {
+    "Cluster_DBSCAN":0,
+    "Recency":250.15,
+    "Frequency":2.0,
+    "Monetary":312.67,
+    "Tama\u00f1o":1141,
+    "Perfil":"\u26a0\ufe0f  Bicompra Inactivos",
+    "Estrategia":"Reactivaci\u00f3n: campa\u00f1a de segunda oportunidad con cup\u00f3n de descuento."
+  },
+  {
+    "Cluster_DBSCAN":1,
+    "Recency":116.26,
+    "Frequency":5.43,
+    "Monetary":905.25,
+    "Tama\u00f1o":4609,
+    "Perfil":"\u2b50 Alta Actividad",
+    "Estrategia":"Retenci\u00f3n: programa de lealtad, mantener engagement, aumentar ticket medio."
+  },
+  {
+    "Cluster_DBSCAN":2,
+    "Recency":184.71,
+    "Frequency":3.0,
+    "Monetary":492.85,
+    "Tama\u00f1o":1521,
+    "Perfil":"\ud83d\udd04 Frecuencia Media",
+    "Estrategia":"Desarrollo de frecuencia: comunicaciones regulares, sugerencias de historial."
+  },
+  {
+    "Cluster_DBSCAN":3,
+    "Recency":366.36,
+    "Frequency":1.0,
+    "Monetary":170.49,
+    "Tama\u00f1o":564,
+    "Perfil":"\ud83d\udd34 Compradores \u00danicos Inactivos",
+    "Estrategia":"Conversi\u00f3n primera-a-segunda compra: follow-up personalizado por categor\u00eda."
+  }
+]
